@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="База знаний ЕГЭ 2027"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:paddingBottom="20dp"
+            android:gravity="center"/>
+
+        <!-- МАТЕМАТИКА -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="МАТЕМАТИКА (ПРОФИЛЬ)"
+                    android:textColor="#1976D2"
+                    android:textStyle="bold"
+                    android:textSize="18sp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="• Алгебра: Свойства степеней и логарифмов, тригонометрические формулы приведения, производная и первообразная.\n• Геометрия: Теорема синусов/косинусов, объемы тел вращения (конус, цилиндр, шар), площади многогранников.\n• Вероятность: Классическое определение, сумма и произведение вероятностей, формула Бернулли.\n• Задание 18: Исследование функций с параметром."
+                    android:textSize="14sp"
+                    android:paddingTop="10dp"
+                    android:textColor="#555555"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- РУССКИЙ ЯЗЫК -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="РУССКИЙ ЯЗЫК"
+                    android:textColor="#388E3C"
+                    android:textStyle="bold"
+                    android:textSize="18sp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="• Орфография: Правописание корней (лаг-лож, раст-ращ-рос), приставок (пре-при), суффиксов (н-нн).\n• Пунктуация: Обособленные определения и обстоятельства, знаки в сложноподчиненных предложениях (СПП).\n• Культура речи: Паронимы (абонент/абонемент), орфоэпия (ударения в причастиях).\n• Сочинение: Структура (проблема, комментарий, авторская позиция, аргументация)."
+                    android:textSize="14sp"
+                    android:paddingTop="10dp"
+                    android:textColor="#555555"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ОБЩЕСТВОЗНАНИЕ -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ОБЩЕСТВОЗНАНИЕ"
+                    android:textColor="#F57C00"
+                    android:textStyle="bold"
+                    android:textSize="18sp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="• Экономика: Рыночный механизм, инфляция, ВВП, фискальная и монетарная политика.\n• Политика: Формы государственного устройства, политические режимы, полномочия органов власти РФ.\n• Право: Конституция РФ, гражданское, трудовое и семейное право, юридическая ответственность.\n• Социология: Социальная стратификация и мобильность."
+                    android:textSize="14sp"
+                    android:paddingTop="10dp"
+                    android:textColor="#555555"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ФИЗИКА -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ФИЗИКА"
+                    android:textColor="#D32F2F"
+                    android:textStyle="bold"
+                    android:textSize="18sp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="• Механика: Кинематика, законы Ньютона, закон сохранения импульса и энергии.\n• Термодинамика: МКТ, первый закон термодинамики, циклы тепловых машин.\n• Электродинамика: Закон Кулона, закон Ома, правила Кирхгофа, электромагнитная индукция.\n• Квантовая физика: Фотоэффект, уравнение Эйнштейна."
+                    android:textSize="14sp"
+                    android:paddingTop="10dp"
+                    android:textColor="#555555"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ИНФОРМАТИКА -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ИНФОРМАТИКА"
+                    android:textColor="#00796B"
+                    android:textStyle="bold"
+                    android:textSize="18sp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="• Программирование: Работа с массивами, строками и файлами в Python, рекурсия.\n• Алгоритмы: Теория графов (поиск путей), динамическое программирование.\n• Базы данных: Реляционные таблицы, фильтрация данных в Excel.\n• Кодирование: Измерение объема информации, системы счисления."
+                    android:textSize="14sp"
+                    android:paddingTop="10dp"
+                    android:textColor="#555555"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- ХИМИЯ И БИОЛОГИЯ -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ЕСТЕСТВЕННЫЕ НАУКИ"
+                    android:textColor="#7B1FA2"
+                    android:textStyle="bold"
+                    android:textSize="18sp"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="• Химия: Строение атома, ОВР, гидролиз, классификация органических соединений.\n• Биология: Генетические задачи, циклы растений, анатомия человека, эволюционное учение."
+                    android:textSize="14sp"
+                    android:paddingTop="10dp"
+                    android:textColor="#555555"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>

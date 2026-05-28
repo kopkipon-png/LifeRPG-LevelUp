@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardBackgroundColor="#1E1E1E">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_alignParentStart="true"
+            android:layout_toStartOf="@+id/btnComplete">
+
+            <TextView
+                android:id="@+id/questTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Квест"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/questReward"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Награда: 50 XP, 10 Gold"
+                android:textColor="#FFCF33" />
+
+            <TextView
+                android:id="@+id/questDeadline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Время: 2 часа"
+                android:textColor="#FF5252"
+                android:textSize="12sp"
+                android:textStyle="italic"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnComplete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:text="ГОТОВО"
+            android:backgroundTint="#03DAC5"
+            android:textColor="#000000" />
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>
